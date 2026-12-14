@@ -16,7 +16,7 @@ video,.shot{width:100%;border-radius:14px;border:1px solid var(--line);display:b
 video.first{margin-top:101px}
 video.second{margin-top:28px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:56px;align-items:start}
-.grid h2{font-size:30px;line-height:1.2;letter-spacing:-.01em;margin:-7px 0 8px}.grid p{color:var(--mute);margin:0}
+.grid h2{font-size:30px;line-height:1.2;letter-spacing:-.01em;margin:-1px 0 8px}.grid p{color:var(--mute);margin:0}
 .grid.flip .text{order:2}
 .prose{max-width:720px;margin:0 auto;padding-top:40px}
 .prose h1{font-size:40px;letter-spacing:-.02em;margin:0 0 6px}.prose h2{font-size:22px;margin:34px 0 8px}
