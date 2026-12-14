@@ -13,6 +13,7 @@ main{max-width:1080px;margin:0 auto;padding:0 24px 80px}
 .btn:hover{text-decoration:none;opacity:.9}
 .small{font-size:14px;color:var(--mute);margin-top:12px}
 video,.shot{width:100%;border-radius:14px;border:1px solid var(--line);display:block;background:#000}
+video.second{margin-top:28px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:56px;align-items:center}
 .grid h2{font-size:30px;letter-spacing:-.01em;margin:0 0 8px}.grid p{color:var(--mute);margin:0}
 .grid.flip .text{order:2}
