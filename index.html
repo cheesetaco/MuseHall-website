@@ -64,5 +64,10 @@
   </div>
 </main>
 <footer><span>© 2026 Kyle Rutland</span><a href="support/index.html">Support</a><a href="privacy/index.html">Privacy policy</a><a href="mailto:hello@musehall.app">hello@musehall.app</a></footer>
+<script>
+// Text left of a picture: slide the block so its longest line sits the same 28 px from the picture as text on the right does.
+function snug(){var wide=innerWidth>760;document.querySelectorAll('.grid:not(.flip) .text').forEach(function(t){t.style.transform='';if(!wide)return;var maxR=0;t.querySelectorAll('h2,p').forEach(function(e){var r=document.createRange();r.selectNodeContents(e);Array.from(r.getClientRects()).forEach(function(c){if(c.width>0)maxR=Math.max(maxR,c.right);});});var edge=t.getBoundingClientRect().right;t.style.transform='translateX('+Math.round(edge-maxR)+'px)';});}
+addEventListener('load',snug);addEventListener('resize',snug);
+</script>
 </body>
 </html>
