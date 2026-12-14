@@ -23,4 +23,4 @@ video.second{margin-top:28px}
 .prose p,.prose li{color:#d2d2d7}.prose .date{color:var(--mute);font-size:15px}
 footer{border-top:1px solid var(--line);max-width:1080px;margin:0 auto;padding:22px 24px 40px;font-size:13px;color:var(--mute);display:flex;gap:20px;flex-wrap:wrap}
 footer a{color:var(--mute)}
-@media (max-width:760px){.grid{grid-template-columns:1fr}.grid.flip .text{order:0}.hero h1{font-size:56px;line-height:1.1;letter-spacing:-.02em;margin:0 0 6px}}
+@media (max-width:760px){.grid{grid-template-columns:1fr}.grid.flip .text{order:0}.hero h1{font-size:42px}}
